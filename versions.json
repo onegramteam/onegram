@@ -1,38 +1,93 @@
 {
  "v": 1,
- "sites": {
-  "darkgram": "darkgram.me",
-  "onegram": "onegram.me",
-  "devgram": "onegram.me"
- },
  "clients": {
   "darkgram": {
    "android": {
     "version": "2.0.0",
     "date": "2026-12-15",
     "files": {
-     "darkgram": "Darkgram_2.0.0.apk",
-     "darkgram-nogms": "Darkgram_2.0.0_noGoogle.apk",
-     "darkgram-c2": "Darkgram_2.0.0_Phobos.apk",
-     "darkgram-c2-nogms": "Darkgram_2.0.0_Phobos_noGoogle.apk",
-     "darkgram-c3": "Darkgram_2.0.0_Deimos.apk",
-     "darkgram-c3-nogms": "Darkgram_2.0.0_Deimos_noGoogle.apk"
+     "darkgram": {
+      "file": "Darkgram_2.0.0.apk",
+      "size": 160376447,
+      "sha256": "66d3791f1052c4f3c417897a6956a0b0ee4dbc794ab8e44ed942aa1811d30e03",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.0.apk",
+      "mirrors": []
+     },
+     "darkgram-nogms": {
+      "file": "Darkgram_2.0.0_noGoogle.apk",
+      "size": 156805335,
+      "sha256": "064aa715ee49271c69ef809c873f268261321b781b5751803c561917c274c807",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.0_noGoogle.apk",
+      "mirrors": []
+     },
+     "darkgram-c2": {
+      "file": "Darkgram_2.0.0_Phobos.apk",
+      "size": 160376498,
+      "sha256": "9419c4e843c644ab6ee023e55f667f0d676bb322bcb27022a6e13f0fec444453",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Phobos.apk",
+      "mirrors": []
+     },
+     "darkgram-c2-nogms": {
+      "file": "Darkgram_2.0.0_Phobos_noGoogle.apk",
+      "size": 156805272,
+      "sha256": "fbfc3ed881662df6c77ac622f675910a9f17e7ade3440f17cbd45b918bc2e9cf",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Phobos_noGoogle.apk",
+      "mirrors": []
+     },
+     "darkgram-c3": {
+      "file": "Darkgram_2.0.0_Deimos.apk",
+      "size": 160376492,
+      "sha256": "ed892d3e2daef1d75491203fe40fe3f46318349e91826901cebc9b60651f041b",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Deimos.apk",
+      "mirrors": []
+     },
+     "darkgram-c3-nogms": {
+      "file": "Darkgram_2.0.0_Deimos_noGoogle.apk",
+      "size": 156805287,
+      "sha256": "628b24232685fefbd8f9bb7752ed5cd5531d2c5b086cf66c0c0bd5f50427c836",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Deimos_noGoogle.apk",
+      "mirrors": []
+     }
     }
    },
    "mac": {
     "version": "1.0.0",
     "date": "2026-12-15",
     "files": {
-     "darkgram": "Darkgram-1.0.0.dmg",
-     "darkgram-c2": "Darkgram-1.0.0-Phobos.dmg",
-     "darkgram-c3": "Darkgram-1.0.0-Deimos.dmg"
+     "darkgram": {
+      "file": "Darkgram-1.0.0.dmg",
+      "size": 346965605,
+      "sha256": "dd71e68640bc8a613cb6a3f482db08aaef838d5444de553ed4faa1356fcc958b",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.0.dmg",
+      "mirrors": []
+     },
+     "darkgram-c2": {
+      "file": "Darkgram-1.0.0-Phobos.dmg",
+      "size": 346977592,
+      "sha256": "8ec987c9bb70d01d789b2dfda644fc8db436a311268526326186057c4b30a248",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.0-Phobos.dmg",
+      "mirrors": []
+     },
+     "darkgram-c3": {
+      "file": "Darkgram-1.0.0-Deimos.dmg",
+      "size": 346977125,
+      "sha256": "0badb63ef206e075b627582624c4cb54771631ed2d997adb1fc31fdd08221bc3",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.0-Deimos.dmg",
+      "mirrors": []
+     }
     }
    },
    "ios": {
     "version": "0.1.0",
     "date": "2026-12-15",
     "files": {
-     "darkgram": "Darkgram-iOS-0.1.0.ipa"
+     "darkgram": {
+      "file": "Darkgram-iOS-0.1.0.ipa",
+      "size": 84707287,
+      "sha256": "46cbdc0ec971c98c8232d10a0d8b4110a31bc68b5ea139df64afc13222554f03",
+      "url": "https://darkgram.me/dl/Darkgram-iOS-0.1.0.ipa",
+      "mirrors": []
+     }
     }
    }
   },
@@ -41,22 +96,54 @@
     "version": "2.0.0",
     "date": "2026-12-15",
     "files": {
-     "devgram": "Devgram_2.0.0.apk",
-     "devgram-nogms": "Devgram_2.0.0_noGoogle.apk"
+     "devgram": {
+      "file": "Devgram_2.0.0.apk",
+      "size": 160785342,
+      "sha256": "cb901de5e47021cc7570d9464516201b46b7d472b4cf4008846d7a63d92e3b18",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram_2.0.0.apk",
+      "mirrors": [
+       "https://onegram.me/dl/Devgram_2.0.0.apk"
+      ]
+     },
+     "devgram-nogms": {
+      "file": "Devgram_2.0.0_noGoogle.apk",
+      "size": 157214063,
+      "sha256": "f75800b29bd037d4137a85f7c1d827c8cad75b5de9537f4f46fea856159ec917",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram_2.0.0_noGoogle.apk",
+      "mirrors": [
+       "https://onegram.me/dl/Devgram_2.0.0_noGoogle.apk"
+      ]
+     }
     }
    },
    "mac": {
     "version": "1.0.0",
     "date": "2026-12-15",
     "files": {
-     "devgram": "Devgram-1.0.0.dmg"
+     "devgram": {
+      "file": "Devgram-1.0.0.dmg",
+      "size": 347004067,
+      "sha256": "23c78f1283cd5a78096bd5d9d157e0c9ad7aa2f16f35c9acb27958eca91993cf",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram-1.0.0.dmg",
+      "mirrors": [
+       "https://onegram.me/dl/Devgram-1.0.0.dmg"
+      ]
+     }
     }
    },
    "ios": {
     "version": "0.1.0",
     "date": "2026-12-15",
     "files": {
-     "devgram": "Devgram-iOS-0.1.0.ipa"
+     "devgram": {
+      "file": "Devgram-iOS-0.1.0.ipa",
+      "size": 85091716,
+      "sha256": "c8051730fceb9729d735452fe3d521bc95ed51802d6914ae7770f65b483df298",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram-iOS-0.1.0.ipa",
+      "mirrors": [
+       "https://onegram.me/dl/Devgram-iOS-0.1.0.ipa"
+      ]
+     }
     }
    }
   },
@@ -65,21 +152,45 @@
     "version": "2.0.0",
     "date": "2026-12-15",
     "files": {
-     "onegram": "Onegram_2.0.0.apk"
+     "onegram": {
+      "file": "Onegram_2.0.0.apk",
+      "size": 122080024,
+      "sha256": "86083f829fa2282e4f4d6884df7f32fde0459237c8cd2a6a431c566c0df516d3",
+      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.0/Onegram_2.0.0.apk",
+      "mirrors": [
+       "https://onegram.me/dl/Onegram_2.0.0.apk"
+      ]
+     }
     }
    },
    "mac": {
     "version": "1.0.0",
     "date": "2026-12-15",
     "files": {
-     "onegram": "Onegram-1.0.0.dmg"
+     "onegram": {
+      "file": "Onegram-1.0.0.dmg",
+      "size": 348036431,
+      "sha256": "c3917d0cb137c08bd428881d1e067d56cc6259dd142372b5a470bf434f3c8652",
+      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.0/Onegram-1.0.0.dmg",
+      "mirrors": [
+       "https://onegram.me/dl/Onegram-1.0.0.dmg"
+      ]
+     }
     }
    },
    "ios": {
     "version": "0.1.0",
     "date": "2026-12-15",
     "files": {
-     "onegram": "Onegram-iOS-0.1.0.ipa"
+     "onegram": {
+      "file": "Onegram-iOS-0.1.0.ipa",
+      "size": 84912084,
+      "sha256": "6db10f1db5148503be62ac1744b941817a1db2ec0808897644bb5679a366f040",
+      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.0/Onegram-iOS-0.1.0.ipa",
+      "mirrors": [
+       "https://onegram.me/dl/Onegram-iOS-0.1.0.ipa"
+      ]
+     }
     }
    }
   }
