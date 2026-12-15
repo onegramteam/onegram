@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "sites": {
+  "darkgram": "darkgram.me",
+  "onegram": "onegram.me",
+  "devgram": "onegram.me"
+ },
+ "clients": {
+  "darkgram": {
+   "android": {
+    "version": "2.0.0",
+    "date": "2026-12-15",
+    "files": {
+     "darkgram": "Darkgram_2.0.0.apk",
+     "darkgram-nogms": "Darkgram_2.0.0_noGoogle.apk",
+     "darkgram-c2": "Darkgram_2.0.0_Phobos.apk",
+     "darkgram-c2-nogms": "Darkgram_2.0.0_Phobos_noGoogle.apk",
+     "darkgram-c3": "Darkgram_2.0.0_Deimos.apk",
+     "darkgram-c3-nogms": "Darkgram_2.0.0_Deimos_noGoogle.apk"
+    }
+   },
+   "mac": {
+    "version": "1.0.0",
+    "date": "2026-12-15",
+    "files": {
+     "darkgram": "Darkgram-1.0.0.dmg",
+     "darkgram-c2": "Darkgram-1.0.0-Phobos.dmg",
+     "darkgram-c3": "Darkgram-1.0.0-Deimos.dmg"
+    }
+   },
+   "ios": {
+    "version": "0.1.0",
+    "date": "2026-12-15",
+    "files": {
+     "darkgram": "Darkgram-iOS-0.1.0.ipa"
+    }
+   }
+  },
+  "devgram": {
+   "android": {
+    "version": "2.0.0",
+    "date": "2026-12-15",
+    "files": {
+     "devgram": "Devgram_2.0.0.apk",
+     "devgram-nogms": "Devgram_2.0.0_noGoogle.apk"
+    }
+   },
+   "mac": {
+    "version": "1.0.0",
+    "date": "2026-12-15",
+    "files": {
+     "devgram": "Devgram-1.0.0.dmg"
+    }
+   },
+   "ios": {
+    "version": "0.1.0",
+    "date": "2026-12-15",
+    "files": {
+     "devgram": "Devgram-iOS-0.1.0.ipa"
+    }
+   }
+  },
+  "onegram": {
+   "android": {
+    "version": "2.0.0",
+    "date": "2026-12-15",
+    "files": {
+     "onegram": "Onegram_2.0.0.apk"
+    }
+   },
+   "mac": {
+    "version": "1.0.0",
+    "date": "2026-12-15",
+    "files": {
+     "onegram": "Onegram-1.0.0.dmg"
+    }
+   },
+   "ios": {
+    "version": "0.1.0",
+    "date": "2026-12-15",
+    "files": {
+     "onegram": "Onegram-iOS-0.1.0.ipa"
+    }
+   }
+  }
+ }
+}
