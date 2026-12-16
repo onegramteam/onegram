@@ -78,14 +78,14 @@
     }
    },
    "ios": {
-    "version": "0.1.0",
-    "date": "2026-12-15",
+    "version": "0.1.1",
+    "date": "2026-12-16",
     "files": {
      "darkgram": {
-      "file": "Darkgram-iOS-0.1.0.ipa",
-      "size": 84707287,
-      "sha256": "46cbdc0ec971c98c8232d10a0d8b4110a31bc68b5ea139df64afc13222554f03",
-      "url": "https://darkgram.me/dl/Darkgram-iOS-0.1.0.ipa",
+      "file": "Darkgram-iOS-0.1.1.ipa",
+      "size": 84691925,
+      "sha256": "fd279cfec0860bd71e12f45836286a449e3509e2e2a76ea9a94627c1685c606b",
+      "url": "https://darkgram.me/dl/Darkgram-iOS-0.1.1.ipa",
       "mirrors": []
      }
     }
@@ -132,16 +132,16 @@
     }
    },
    "ios": {
-    "version": "0.1.0",
-    "date": "2026-12-15",
+    "version": "0.1.1",
+    "date": "2026-12-16",
     "files": {
      "devgram": {
-      "file": "Devgram-iOS-0.1.0.ipa",
-      "size": 85091716,
-      "sha256": "c8051730fceb9729d735452fe3d521bc95ed51802d6914ae7770f65b483df298",
-      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram-iOS-0.1.0.ipa",
+      "file": "Devgram-iOS-0.1.1.ipa",
+      "size": 85117869,
+      "sha256": "1f98b9c5f3dba6cb8ad89ce7d3fe20794d97a66a943fe62552ae45dd5878a383",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.1/Devgram-iOS-0.1.1.ipa",
       "mirrors": [
-       "https://onegram.me/dl/Devgram-iOS-0.1.0.ipa"
+       "https://onegram.me/dl/Devgram-iOS-0.1.1.ipa"
       ]
      }
     }
@@ -179,16 +179,16 @@
     }
    },
    "ios": {
-    "version": "0.1.0",
-    "date": "2026-12-15",
+    "version": "0.1.1",
+    "date": "2026-12-16",
     "files": {
      "onegram": {
-      "file": "Onegram-iOS-0.1.0.ipa",
-      "size": 84912084,
-      "sha256": "6db10f1db5148503be62ac1744b941817a1db2ec0808897644bb5679a366f040",
-      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.0/Onegram-iOS-0.1.0.ipa",
+      "file": "Onegram-iOS-0.1.1.ipa",
+      "size": 84946846,
+      "sha256": "e8008211e308e3d647c3e090ea435d7ac0ecdb7c69eb4979cf846588506b8a38",
+      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.1/Onegram-iOS-0.1.1.ipa",
       "mirrors": [
-       "https://onegram.me/dl/Onegram-iOS-0.1.0.ipa"
+       "https://onegram.me/dl/Onegram-iOS-0.1.1.ipa"
       ]
      }
     }
