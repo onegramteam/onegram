@@ -219,6 +219,21 @@
       ]
      }
     }
+   },
+   "linux": {
+    "version": "1.0.1",
+    "date": "2026-12-16",
+    "files": {
+     "onegram": {
+      "file": "Onegram-1.0.1-linux-x86_64.tar.xz",
+      "size": 96094628,
+      "sha256": "fddbe27c92db3c150d294789f4589f9211f7603a58e1acc9c18753406258840a",
+      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.1/Onegram-1.0.1-linux-x86_64.tar.xz",
+      "mirrors": [
+       "https://onegram.me/dl/Onegram-1.0.1-linux-x86_64.tar.xz"
+      ]
+     }
+    }
    }
   }
  }
