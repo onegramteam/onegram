@@ -3,49 +3,49 @@
  "clients": {
   "darkgram": {
    "android": {
-    "version": "2.0.0",
-    "date": "2026-12-15",
+    "version": "2.0.1",
+    "date": "2026-12-16",
     "files": {
      "darkgram": {
-      "file": "Darkgram_2.0.0.apk",
-      "size": 160376447,
-      "sha256": "66d3791f1052c4f3c417897a6956a0b0ee4dbc794ab8e44ed942aa1811d30e03",
-      "url": "https://darkgram.me/dl/Darkgram_2.0.0.apk",
+      "file": "Darkgram_2.0.1.apk",
+      "size": 160382983,
+      "sha256": "3ef66adad51db330d0ef92bf85de1af7dfc328ae42f4bd1435811ceba41447fe",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.1.apk",
       "mirrors": []
      },
      "darkgram-nogms": {
-      "file": "Darkgram_2.0.0_noGoogle.apk",
-      "size": 156805335,
-      "sha256": "064aa715ee49271c69ef809c873f268261321b781b5751803c561917c274c807",
-      "url": "https://darkgram.me/dl/Darkgram_2.0.0_noGoogle.apk",
+      "file": "Darkgram_2.0.1_noGoogle.apk",
+      "size": 156814533,
+      "sha256": "ca0bd03e3c996ccdbf03b248a1cbf829debd2cb83cb6de414a17a549552930d2",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.1_noGoogle.apk",
       "mirrors": []
      },
      "darkgram-c2": {
-      "file": "Darkgram_2.0.0_Phobos.apk",
-      "size": 160376498,
-      "sha256": "9419c4e843c644ab6ee023e55f667f0d676bb322bcb27022a6e13f0fec444453",
-      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Phobos.apk",
+      "file": "Darkgram_2.0.1_Phobos.apk",
+      "size": 160383529,
+      "sha256": "fba726f654c7dde961646a5879c4953e7be86923795cc9826d3a2c264567f3e0",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.1_Phobos.apk",
       "mirrors": []
      },
      "darkgram-c2-nogms": {
-      "file": "Darkgram_2.0.0_Phobos_noGoogle.apk",
-      "size": 156805272,
-      "sha256": "fbfc3ed881662df6c77ac622f675910a9f17e7ade3440f17cbd45b918bc2e9cf",
-      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Phobos_noGoogle.apk",
+      "file": "Darkgram_2.0.1_Phobos_noGoogle.apk",
+      "size": 156814564,
+      "sha256": "6f37964033230912ec9b1dfa72a7f55674998e0261a82270cfe5fa8341f3be54",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.1_Phobos_noGoogle.apk",
       "mirrors": []
      },
      "darkgram-c3": {
-      "file": "Darkgram_2.0.0_Deimos.apk",
-      "size": 160376492,
-      "sha256": "ed892d3e2daef1d75491203fe40fe3f46318349e91826901cebc9b60651f041b",
-      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Deimos.apk",
+      "file": "Darkgram_2.0.1_Deimos.apk",
+      "size": 160383511,
+      "sha256": "aa176fb8fcfa8385d1b201b4cb0cd41ec32bc1989f472bc1195098ddeaedc9bd",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.1_Deimos.apk",
       "mirrors": []
      },
      "darkgram-c3-nogms": {
-      "file": "Darkgram_2.0.0_Deimos_noGoogle.apk",
-      "size": 156805287,
-      "sha256": "628b24232685fefbd8f9bb7752ed5cd5531d2c5b086cf66c0c0bd5f50427c836",
-      "url": "https://darkgram.me/dl/Darkgram_2.0.0_Deimos_noGoogle.apk",
+      "file": "Darkgram_2.0.1_Deimos_noGoogle.apk",
+      "size": 156814556,
+      "sha256": "e8639c8efb6e99984bcdd1f74b0bf915eb75916a134c24787ae0d2c23d3053fc",
+      "url": "https://darkgram.me/dl/Darkgram_2.0.1_Deimos_noGoogle.apk",
       "mirrors": []
      }
     }
@@ -93,25 +93,25 @@
   },
   "devgram": {
    "android": {
-    "version": "2.0.0",
-    "date": "2026-12-15",
+    "version": "2.0.1",
+    "date": "2026-12-16",
     "files": {
      "devgram": {
-      "file": "Devgram_2.0.0.apk",
-      "size": 160785342,
-      "sha256": "cb901de5e47021cc7570d9464516201b46b7d472b4cf4008846d7a63d92e3b18",
-      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram_2.0.0.apk",
+      "file": "Devgram_2.0.1.apk",
+      "size": 160789579,
+      "sha256": "ed290101ad52526b02dff53c02e2e12901c902c28302c815d87d862434db3181",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.1/Devgram_2.0.1.apk",
       "mirrors": [
-       "https://onegram.me/dl/Devgram_2.0.0.apk"
+       "https://onegram.me/dl/Devgram_2.0.1.apk"
       ]
      },
      "devgram-nogms": {
-      "file": "Devgram_2.0.0_noGoogle.apk",
-      "size": 157214063,
-      "sha256": "f75800b29bd037d4137a85f7c1d827c8cad75b5de9537f4f46fea856159ec917",
-      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram_2.0.0_noGoogle.apk",
+      "file": "Devgram_2.0.1_noGoogle.apk",
+      "size": 157220932,
+      "sha256": "24073c8fc56f8e0c2f827b7dd8c4e4f728391190c9cdec1dc6e93ee31b34f40d",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.1/Devgram_2.0.1_noGoogle.apk",
       "mirrors": [
-       "https://onegram.me/dl/Devgram_2.0.0_noGoogle.apk"
+       "https://onegram.me/dl/Devgram_2.0.1_noGoogle.apk"
       ]
      }
     }
@@ -149,16 +149,16 @@
   },
   "onegram": {
    "android": {
-    "version": "2.0.0",
-    "date": "2026-12-15",
+    "version": "2.0.1",
+    "date": "2026-12-16",
     "files": {
      "onegram": {
-      "file": "Onegram_2.0.0.apk",
-      "size": 122080024,
-      "sha256": "86083f829fa2282e4f4d6884df7f32fde0459237c8cd2a6a431c566c0df516d3",
-      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.0/Onegram_2.0.0.apk",
+      "file": "Onegram_2.0.1.apk",
+      "size": 122087194,
+      "sha256": "8af564fad7e7d70df2b029501e08b6857a0aa1ed3cc0447a22b841b7252209bb",
+      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.1/Onegram_2.0.1.apk",
       "mirrors": [
-       "https://onegram.me/dl/Onegram_2.0.0.apk"
+       "https://onegram.me/dl/Onegram_2.0.1.apk"
       ]
      }
     }
