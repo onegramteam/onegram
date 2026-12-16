@@ -89,6 +89,26 @@
       "mirrors": []
      }
     }
+   },
+   "linux": {
+    "version": "1.0.1",
+    "date": "2026-12-16",
+    "files": {
+     "darkgram": {
+      "file": "Darkgram-1.0.1-linux-x86_64.tar.xz",
+      "size": 96104828,
+      "sha256": "18023676fc2e5080eeaa30263d4908c1ada0671993d64930c9082bddead05d27",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.1-linux-x86_64.tar.xz",
+      "mirrors": []
+     },
+     "darkgram-c2": {
+      "file": "Darkgram-1.0.1-Phobos-linux-x86_64.tar.xz",
+      "size": 96100972,
+      "sha256": "404d3e480b373e9f0557d5fb1c5aef968933dcb81e658b42012dda736fe5d3d0",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.1-Phobos-linux-x86_64.tar.xz",
+      "mirrors": []
+     }
+    }
    }
   },
   "devgram": {
