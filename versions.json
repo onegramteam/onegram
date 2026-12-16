@@ -107,6 +107,13 @@
       "sha256": "404d3e480b373e9f0557d5fb1c5aef968933dcb81e658b42012dda736fe5d3d0",
       "url": "https://darkgram.me/dl/Darkgram-1.0.1-Phobos-linux-x86_64.tar.xz",
       "mirrors": []
+     },
+     "darkgram-c3": {
+      "file": "Darkgram-1.0.1-Deimos-linux-x86_64.tar.xz",
+      "size": 96098968,
+      "sha256": "dd4abf187da55be85bebd013a53258f85cdf97c7143448583da2a4b7c5aea9a1",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.1-Deimos-linux-x86_64.tar.xz",
+      "mirrors": []
      }
     }
    }
