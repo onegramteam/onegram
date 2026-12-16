@@ -51,28 +51,28 @@
     }
    },
    "mac": {
-    "version": "1.0.0",
-    "date": "2026-12-15",
+    "version": "1.0.1",
+    "date": "2026-12-16",
     "files": {
      "darkgram": {
-      "file": "Darkgram-1.0.0.dmg",
-      "size": 346965605,
-      "sha256": "dd71e68640bc8a613cb6a3f482db08aaef838d5444de553ed4faa1356fcc958b",
-      "url": "https://darkgram.me/dl/Darkgram-1.0.0.dmg",
+      "file": "Darkgram-1.0.1.dmg",
+      "size": 346988949,
+      "sha256": "830ad9cc2d6721c7dcc313aba0b2e17516fb22ebf6345242c385bb9ad4a676a1",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.1.dmg",
       "mirrors": []
      },
      "darkgram-c2": {
-      "file": "Darkgram-1.0.0-Phobos.dmg",
-      "size": 346977592,
-      "sha256": "8ec987c9bb70d01d789b2dfda644fc8db436a311268526326186057c4b30a248",
-      "url": "https://darkgram.me/dl/Darkgram-1.0.0-Phobos.dmg",
+      "file": "Darkgram-1.0.1-Phobos.dmg",
+      "size": 346972317,
+      "sha256": "090c53e0f9e2e2806e994052017df38cebf1ba01ebf32878c4b362097daf72ec",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.1-Phobos.dmg",
       "mirrors": []
      },
      "darkgram-c3": {
-      "file": "Darkgram-1.0.0-Deimos.dmg",
-      "size": 346977125,
-      "sha256": "0badb63ef206e075b627582624c4cb54771631ed2d997adb1fc31fdd08221bc3",
-      "url": "https://darkgram.me/dl/Darkgram-1.0.0-Deimos.dmg",
+      "file": "Darkgram-1.0.1-Deimos.dmg",
+      "size": 346930302,
+      "sha256": "614461bdcba322ee8b5ba757003da454c928b231681eab0f07aeac7d32f19b6b",
+      "url": "https://darkgram.me/dl/Darkgram-1.0.1-Deimos.dmg",
       "mirrors": []
      }
     }
@@ -117,16 +117,16 @@
     }
    },
    "mac": {
-    "version": "1.0.0",
-    "date": "2026-12-15",
+    "version": "1.0.1",
+    "date": "2026-12-16",
     "files": {
      "devgram": {
-      "file": "Devgram-1.0.0.dmg",
-      "size": 347004067,
-      "sha256": "23c78f1283cd5a78096bd5d9d157e0c9ad7aa2f16f35c9acb27958eca91993cf",
-      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.0/Devgram-1.0.0.dmg",
+      "file": "Devgram-1.0.1.dmg",
+      "size": 347077560,
+      "sha256": "3851540943e776bb6128384c2a546082284830e45f29662d0d0f3d3690282046",
+      "url": "https://github.com/onegramteam/onegram/releases/download/devgram-v2.0.1/Devgram-1.0.1.dmg",
       "mirrors": [
-       "https://onegram.me/dl/Devgram-1.0.0.dmg"
+       "https://onegram.me/dl/Devgram-1.0.1.dmg"
       ]
      }
     }
@@ -164,16 +164,16 @@
     }
    },
    "mac": {
-    "version": "1.0.0",
-    "date": "2026-12-15",
+    "version": "1.0.1",
+    "date": "2026-12-16",
     "files": {
      "onegram": {
-      "file": "Onegram-1.0.0.dmg",
-      "size": 348036431,
-      "sha256": "c3917d0cb137c08bd428881d1e067d56cc6259dd142372b5a470bf434f3c8652",
-      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.0/Onegram-1.0.0.dmg",
+      "file": "Onegram-1.0.1.dmg",
+      "size": 346964656,
+      "sha256": "4fcb736e85297484f18ddafa4728d36a09826ac7bba01101dcec62221dc52352",
+      "url": "https://github.com/onegramteam/onegram/releases/download/v2.0.1/Onegram-1.0.1.dmg",
       "mirrors": [
-       "https://onegram.me/dl/Onegram-1.0.0.dmg"
+       "https://onegram.me/dl/Onegram-1.0.1.dmg"
       ]
      }
     }
